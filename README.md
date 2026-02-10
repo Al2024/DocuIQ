@@ -18,3 +18,14 @@ View your app in AI Studio: https://ai.studio/apps/drive/14JQMFPX8N1o1llpeU_PJfb
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Deploy to Vercel
+
+1. Create a new Vercel project from this GitHub repo.
+2. Set the environment variable `GEMINI_API_KEY` in Vercel (Project Settings -> Environment Variables).
+3. Build settings:
+   - Framework Preset: Vite
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
+
+The app includes [vercel.json](vercel.json) to ensure SPA routing works correctly.

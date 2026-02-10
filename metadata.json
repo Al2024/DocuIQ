@@ -1,0 +1,7 @@
+{
+  "name": "DocuIQ",
+  "description": "A professional document control suite for project management, featuring AI-powered document scanning, revision tracking, and an expert document control chat assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
